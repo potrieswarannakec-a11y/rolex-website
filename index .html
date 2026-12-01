@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRONOS GENÈVE | Authorized Certified Pre-Owned & Rare Rolex Timepieces</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0A0B0A',
+                        charcoal: '#121413',
+                        slateDark: '#1A1D1B',
+                        gold: {
+                            DEFAULT: '#C6A87C',
+                            light: '#DFC7A2',
+                            dark: '#9E8156'
+                        },
+                        rolexGreen: '#006039'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0A0B0A;
+            color: #F4F2ED;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        .luxury-gradient {
+            background: radial-gradient(circle at 75% 30%, rgba(0, 96, 57, 0.16) 0%, rgba(198, 168, 124, 0.08) 35%, rgba(10, 11, 10, 1) 70%);
+        }
+        .gold-border-subtle {
+            border: 1px solid rgba(198, 168, 124, 0.18);
+        }
+        .gold-border-hover:hover {
+            border-color: rgba(198, 168, 124, 0.55);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0A0B0A;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2C2E2D;
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C6A87C;
+        }
+        .watch-card-img {
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .watch-card:hover .watch-card-img {
+            transform: scale(1.06);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-charcoal border-b border-white/5 text-[11px] tracking-[0.2em] uppercase text-stone-400 py-2.5 px-4 text-center">
+        Insured Global Armored Courier • 5-Year In-House Horological Warranty • 100% Certified Authentic
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 bg-obsidian/85 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <!-- Brand -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-8 h-8 rounded-full border border-gold/50 flex items-center justify-center text-gold group-hover:bg-gold group-hover:text-obsidian transition-colors">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L14.5 8.5L21 6L18 14H6L3 6L9.5 8.5L12 2Z" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M6 18H18" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-serif text-xl tracking-[0.22em] font-semibold text-white block leading-none">CHRONOS</span>
+                    <span class="text-[9px] tracking-[0.35em] text-gold uppercase block mt-1">Genève Vault</span>
+                </div>
+            </a>
+
+            <!-- Nav Links -->
+            <nav class="hidden md:flex items-center gap-10 text-xs tracking-[0.18em] uppercase text-stone-300">
+                <a href="#collection" class="hover:text-gold transition-colors">The Vault</a>
+                <a href="#provenance" class="hover:text-gold transition-colors">Authentication</a>
+                <a href="#concierge" class="hover:text-gold transition-colors">Private Sourcing</a>
+            </nav>
+
+            <!-- Bag Action -->
+            <div class="flex items-center gap-5">
+                <button onclick="toggleCart()" class="relative flex items-center gap-2.5 px-4 py-2 rounded-full gold-border-subtle gold-border-hover bg-charcoal/60 text-xs tracking-[0.15em] uppercase text-stone-200 transition-all">
+                    <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                    </svg>
+                    <span class="hidden sm:inline">Acquisition Bag</span>
+                    <span id="cart-badge" class="bg-gold text-obsidian font-semibold text-[10px] w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative luxury-gradient border-b border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 py-20 lg:py-28 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-8">
+                <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-rolexGreen/20 border border-rolexGreen/40 text-emerald-300 text-[11px] tracking-[0.2em] uppercase">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                    2026 Allocation & Unworn Archive
+                </div>
+                <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-normal leading-[1.06] text-white">
+                    Perpetual Mastery.<br>
+                    <span class="italic text-gold-light">Curated Without Waitlists.</span>
+                </h1>
+                <p class="text-stone-400 text-base sm:text-lg max-w-xl leading-relaxed font-light">
+                    Acquire investment-grade, unworn, and certified pre-owned Rolex references. Every timepiece undergoes a 42-point Swiss master watchmaker inspection prior to vault release.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#collection" class="px-8 py-4 bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.2em] uppercase transition-all">
+                        Explore Available Vault
+                    </a>
+                    <a href="#concierge" class="px-8 py-4 gold-border-subtle gold-border-hover text-stone-200 hover:text-gold text-xs tracking-[0.2em] uppercase transition-all">
+                        Request Specific Ref.
+                    </a>
+                </div>
+                <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/10 max-w-lg">
+                    <div>
+                        <p class="font-serif text-2xl text-white">100%</p>
+                        <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Box & Original Papers</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl text-white">48 Hrs</p>
+                        <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Insured Brink's Delivery</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl text-white">5 Years</p>
+                        <p class="text-[11px] uppercase tracking-wider text-stone-500 mt-1">Chronos Guarantee</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Spotlight Card -->
+            <div class="lg:col-span-5">
+                <div class="relative rounded-2xl bg-charcoal/90 gold-border-subtle p-6 sm:p-8 shadow-2xl">
+                    <div class="flex items-center justify-between text-[11px] tracking-[0.18em] uppercase text-gold mb-4">
+                        <span>Spotlight Allocation</span>
+                        <span>Ref. 126500LN</span>
+                    </div>
+                    <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-obsidian mb-6 group cursor-pointer" onclick="openModal(1)">
+                        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85" alt="Rolex Cosmograph Daytona" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent opacity-80"></div>
+                        <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between">
+                            <div>
+                                <span class="text-[10px] uppercase tracking-[0.2em] text-stone-300 block">2025 Unworn • Full Set</span>
+                                <h2 class="font-serif text-2xl text-white">Cosmograph Daytona</h2>
+                            </div>
+                            <span class="font-serif text-xl text-gold">$34,800</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between gap-3">
+                        <button onclick="openModal(1)" class="flex-1 py-3 text-xs tracking-[0.16em] uppercase border border-white/15 hover:border-gold text-stone-200 transition-colors">
+                            Inspect Dossier
+                        </button>
+                        <button onclick="addToCart(1)" class="flex-1 py-3 text-xs tracking-[0.16em] uppercase bg-gold hover:bg-gold-light text-obsidian font-medium transition-colors">
+                            Acquire Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection & Filtering Section -->
+    <section id="collection" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-14">
+            <div>
+                <span class="text-gold text-xs tracking-[0.25em] uppercase block mb-3">Curated Inventory</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-white">The Geneva Vault</h2>
+            </div>
+
+            <!-- Filter & Sort Controls -->
+            <div class="flex flex-wrap items-center gap-3">
+                <div id="category-filters" class="flex flex-wrap gap-2">
+                    <button data-filter="All" class="filter-btn active px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-gold text-obsidian font-medium transition-all">All</button>
+                    <button data-filter="Daytona" class="filter-btn px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-charcoal text-stone-300 border border-white/10 hover:border-gold/50 transition-all">Daytona</button>
+                    <button data-filter="Submariner" class="filter-btn px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-charcoal text-stone-300 border border-white/10 hover:border-gold/50 transition-all">Submariner</button>
+                    <button data-filter="GMT-Master II" class="filter-btn px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-charcoal text-stone-300 border border-white/10 hover:border-gold/50 transition-all">GMT-Master II</button>
+                    <button data-filter="Datejust" class="filter-btn px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-charcoal text-stone-300 border border-white/10 hover:border-gold/50 transition-all">Datejust</button>
+                    <button data-filter="Day-Date" class="filter-btn px-4 py-2 text-xs tracking-[0.15em] uppercase rounded-full bg-charcoal text-stone-300 border border-white/10 hover:border-gold/50 transition-all">Day-Date</button>
+                </div>
+
+                <select id="sort-select" onchange="renderWatches()" class="bg-charcoal border border-white/10 text-stone-300 text-xs tracking-[0.12em] uppercase rounded-full px-4 py-2 focus:outline-none focus:border-gold">
+                    <option value="featured">Sort: Featured</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Watch Grid -->
+        <div id="watch-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Populated dynamically via JS -->
+        </div>
+    </section>
+
+    <!-- Provenance & Authentication Section -->
+    <section id="provenance" class="bg-charcoal border-y border-white/5 py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="max-w-2xl mb-16">
+                <span class="text-gold text-xs tracking-[0.25em] uppercase block mb-3">Uncompromising Standards</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-white mb-4">The 42-Point Horological Protocol</h2>
+                <p class="text-stone-400 font-light leading-relaxed">
+                    Every Rolex in our collection is physically held in our insured vault and verified by Swiss-trained horologists before listing.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-obsidian gold-border-subtle">
+                    <div class="text-gold font-serif text-3xl mb-4">01.</div>
+                    <h3 class="font-serif text-2xl text-white mb-3">Calibre & Amplitude Audit</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed font-light">
+                        Casebacks are opened in a cleanroom environment to verify factory engravings, balance wheel oscillation, and COSC chronometer accuracy within -2/+2 seconds per day.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-obsidian gold-border-subtle">
+                    <div class="text-gold font-serif text-3xl mb-4">02.</div>
+                    <h3 class="font-serif text-2xl text-white mb-3">Global Registry Clearance</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed font-light">
+                        Serial and reference numbers are cross-checked against international stolen-watch databases, warranty card NFC chips, and original boutique provenance records.
+                    </p>
+                </div>
+                <div class="p-8 rounded-2xl bg-obsidian gold-border-subtle">
+                    <div class="text-gold font-serif text-3xl mb-4">03.</div>
+                    <h3 class="font-serif text-2xl text-white mb-3">Armored Global Dispatch</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed font-light">
+                        All acquisitions ship via fully insured armored courier with signature-required hand delivery, complete with original green presentation box, booklets, and warranty card.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Private Concierge Sourcing Section -->
+    <section id="concierge" class="max-w-7xl mx-auto px-6 py-24">
+        <div class="rounded-3xl bg-gradient-to-br from-charcoal via-slateDark to-obsidian gold-border-subtle p-8 sm:p-14 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-5">
+                <span class="text-gold text-xs tracking-[0.25em] uppercase block">Private Client Desk</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-white leading-tight">Seeking an Off-Market or Vintage Reference?</h2>
+                <p class="text-stone-400 font-light leading-relaxed">
+                    From Paul Newman Daytonas to off-catalog gem-set Day-Dates, our Geneva and New York acquisition specialists source rare allocations within 7 business days.
+                </p>
+                <div class="pt-2 text-xs text-stone-400 space-y-2">
+                    <p>• Direct Wire, Escrow.com, & Institutional Crypto Settlement Accepted</p>
+                    <p>• Dedicated Horological Advisor Assigned Within 2 Hours</p>
+                </div>
+            </div>
+
+            <form onsubmit="handleConciergeSubmit(event)" class="lg:col-span-6 space-y-4 bg-obsidian/80 p-6 sm:p-8 rounded-2xl border border-white/10">
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[11px] uppercase tracking-wider text-stone-400 mb-2">Full Name</label>
+                        <input type="text" required placeholder="Alexander Vance" class="w-full bg-charcoal border border-white/10 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] uppercase tracking-wider text-stone-400 mb-2">Private Email</label>
+                        <input type="email" required placeholder="a.vance@domain.com" class="w-full bg-charcoal border border-white/10 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[11px] uppercase tracking-wider text-stone-400 mb-2">Desired Reference / Model</label>
+                        <input type="text" required placeholder="e.g., GMT-Master II 126710BLRO" class="w-full bg-charcoal border border-white/10 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] uppercase tracking-wider text-stone-400 mb-2">Preferred Condition</label>
+                        <select class="w-full bg-charcoal border border-white/10 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold">
+                            <option>Unworn / Factory Stickers</option>
+                            <option>Mint Certified Pre-Owned</option>
+                            <option>Collector Vintage</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[11px] uppercase tracking-wider text-stone-400 mb-2">Notes / Target Year</label>
+                    <textarea rows="2" placeholder="Specify dial preference, bracelet style (Oyster/Jubilee), or target year..." class="w-full bg-charcoal border border-white/10 rounded-lg px-4 py-3 text-sm text-white focus:outline-none focus:border-gold"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.2em] uppercase transition-colors rounded-lg">
+                    Submit Sourcing Brief
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-obsidian py-14 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-stone-500">
+            <div>
+                <span class="font-serif text-lg tracking-[0.2em] text-white">CHRONOS GENÈVE</span>
+                <p class="mt-1">Rue du Rhône 42, 1204 Genève • By Private Appointment</p>
+            </div>
+            <p class="text-center md:text-right max-w-md leading-relaxed">
+                Chronos Genève is an independent luxury timepiece dealer and is not affiliated with Rolex S.A. All trademarks remain the property of their respective owners.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Watch Specification Modal -->
+    <div id="spec-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-charcoal gold-border-subtle rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl relative animate-fadeIn">
+            <button onclick="closeModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-obsidian/80 border border-white/10 text-stone-300 hover:text-gold flex items-center justify-center z-10">
+                ✕
+            </button>
+            <div id="modal-content" class="grid md:grid-cols-12">
+                <!-- Populated dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Slide-Out Acquisition Bag Drawer -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/75 backdrop-blur-xs"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-charcoal border-l border-white/10 flex flex-col justify-between p-6 sm:p-8 shadow-2xl">
+            <div>
+                <div class="flex items-center justify-between pb-6 border-b border-white/10">
+                    <div>
+                        <h3 class="font-serif text-2xl text-white">Acquisition Bag</h3>
+                        <p class="text-[11px] uppercase tracking-widest text-gold mt-0.5">Insured Vault Reservation</p>
+                    </div>
+                    <button onclick="toggleCart()" class="w-8 h-8 rounded-full border border-white/15 text-stone-400 hover:text-white flex items-center justify-center">✕</button>
+                </div>
+
+                <div id="cart-items" class="py-6 space-y-5 max-h-[55vh] overflow-y-auto">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <div class="pt-6 border-t border-white/10 space-y-4">
+                <div class="flex items-center justify-between text-xs uppercase tracking-wider text-stone-400">
+                    <span>Armored Insured Shipping</span>
+                    <span class="text-emerald-400">Complimentary</span>
+                </div>
+                <div class="flex items-center justify-between">
+                    <span class="text-xs uppercase tracking-widest text-stone-300">Total Valuation</span>
+                    <span id="cart-total" class="font-serif text-3xl text-gold">$0</span>
+                </div>
+                <button onclick="initiateCheckout()" id="checkout-btn" class="w-full py-4 bg-gold hover:bg-gold-light disabled:opacity-40 text-obsidian font-semibold text-xs tracking-[0.2em] uppercase transition-colors rounded-lg">
+                    Proceed to Private Wire / Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 transition-all duration-300 bg-obsidian border border-gold/50 text-stone-100 px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 text-xs tracking-wide">
+        <span class="w-2 h-2 rounded-full bg-gold"></span>
+        <span id="toast-msg">Notification</span>
+    </div>
+
+    <script>
+        const watches = [
+            {
+                id: 1,
+                name: "Cosmograph Daytona",
+                subtitle: "Panda Ceramic Bezel",
+                collection: "Daytona",
+                ref: "126500LN",
+                year: "2025",
+                condition: "Unworn • Full Set",
+                price: 34800,
+                caseSize: "40 mm",
+                material: "Oystersteel & Cerachrom",
+                calibre: "Calibre 4131 Automatic",
+                powerReserve: "72 Hours",
+                waterResistance: "100m / 330ft",
+                image: "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=800&q=85",
+                description: "The benchmark for luxury chronographs. Features a white lacquer dial with contrasting black sub-dials, black monobloc Cerachrom bezel, and the upgraded Calibre 4131 movement."
+            },
+            {
+                id: 2,
+                name: "Submariner Date",
+                subtitle: "Starbucks Green Cerachrom",
+                collection: "Submariner",
+                ref: "126610LV",
+                year: "2025",
+                condition: "Unworn • Full Set",
+                price: 16400,
+                caseSize: "41 mm",
+                material: "Oystersteel",
+                calibre: "Calibre 3235 Automatic",
+                powerReserve: "70 Hours",
+                waterResistance: "300m / 1,000ft",
+                image: "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=800&q=85",
+                description: "The quintessential diver's watch pairing a deep black Chromalight dial with Rolex's signature green unidirectional rotatable Cerachrom bezel."
+            },
+            {
+                id: 3,
+                name: "GMT-Master II",
+                subtitle: "Pepsi Jubilee Edition",
+                collection: "GMT-Master II",
+                ref: "126710BLRO",
+                year: "2024",
+                condition: "Mint • Box & Papers",
+                price: 22900,
+                caseSize: "40 mm",
+                material: "Oystersteel",
+                calibre: "Calibre 3285 Automatic",
+                powerReserve: "70 Hours",
+                waterResistance: "100m / 330ft",
+                image: "https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=800&q=85",
+                description: "Designed for intercontinental aviators, featuring the iconic two-color red and blue Cerachrom 24-hour bezel on a supple five-piece link Jubilee bracelet."
+            },
+            {
+                id: 4,
+                name: "Day-Date 40",
+                subtitle: "18k Everose Olive Dial",
+                collection: "Day-Date",
+                ref: "228235",
+                year: "2025",
+                condition: "Unworn • Full Set",
+                price: 54500,
+                caseSize: "40 mm",
+                material: "18k Everose Gold",
+                calibre: "Calibre 3255 Automatic",
+                powerReserve: "70 Hours",
+                waterResistance: "100m / 330ft",
+                image: "https://images.unsplash.com/photo-1587836374828-4dbafa94cf0e?auto=format&fit=crop&w=800&q=85",
+                description: "Known as the Presidents' Watch, crafted in Rolex's proprietary 18k Everose gold alloy with a sunray olive green Roman numeral dial and President bracelet."
+            },
+            {
+                id: 5,
+                name: "Datejust 41",
+                subtitle: "Fluted Blue Motif Jubilee",
+                collection: "Datejust",
+                ref: "126334",
+                year: "2024",
+                condition: "Unworn • Full Set",
+                price: 14950,
+                caseSize: "41 mm",
+                material: "White Rolesor (Steel & 18k White Gold)",
+                calibre: "Calibre 3235 Automatic",
+                powerReserve: "70 Hours",
+                waterResistance: "100m / 330ft",
+                image: "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=800&q=85",
+                description: "Timeless dress-sport versatility combining an 18k white gold fluted bezel with an Oystersteel case and luminous bright blue baton dial."
+            },
+            {
+                id: 6,
+                name: "Submariner No-Date",
+                subtitle: "Classic Symmetry",
+                collection: "Submariner",
+                ref: "124060",
+                year: "2024",
+                condition: "Mint • Box & Papers",
+                price: 13600,
+                caseSize: "41 mm",
+                material: "Oystersteel",
+                calibre: "Calibre 3230 Automatic",
+                powerReserve: "70 Hours",
+                waterResistance: "300m / 1,000ft",
+                image: "https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?auto=format&fit=crop&w=800&q=85",
+                description: "Purist horology with an unobstructed, symmetrical dial free of a Cyclops lens—faithful to the original 1953 Submariner silhouette."
+            }
+        ];
+
+        let currentFilter = 'All';
+        let cart = [];
+
+        function formatPrice(num) {
+            return '$' + num.toLocaleString('en-US');
+        }
+
+        function renderWatches() {
+            const grid = document.getElementById('watch-grid');
+            const sortBy = document.getElementById('sort-select').value;
+
+            let filtered = currentFilter === 'All'
+                ? [...watches]
+                : watches.filter(w => w.collection === currentFilter);
+
+            if (sortBy === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+            if (sortBy === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+
+            grid.innerHTML = filtered.map(watch => `
+                <div class="watch-card rounded-2xl bg-charcoal gold-border-subtle gold-border-hover overflow-hidden flex flex-col justify-between transition-all duration-300">
+                    <div>
+                        <div class="relative aspect-[4/4] bg-obsidian overflow-hidden cursor-pointer" onclick="openModal(${watch.id})">
+                            <img src="${watch.image}" alt="${watch.name}" class="watch-card-img w-full h-full object-cover object-center">
+                            <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-obsidian/85 backdrop-blur-xs border border-white/10 text-[10px] tracking-[0.18em] uppercase text-gold">
+                                Ref. ${watch.ref}
+                            </div>
+                            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-obsidian/85 backdrop-blur-xs text-[10px] tracking-wider uppercase text-stone-300">
+                                ${watch.year}
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="text-[11px] uppercase tracking-[0.18em] text-stone-400 mb-1">${watch.condition}</div>
+                            <h3 class="font-serif text-2xl text-white cursor-pointer hover:text-gold transition-colors" onclick="openModal(${watch.id})">${watch.name}</h3>
+                            <p class="text-xs text-stone-400 mt-0.5">${watch.subtitle} • ${watch.caseSize}</p>
+                        </div>
+                    </div>
+
+                    <div class="px-6 pb-6 pt-4 border-t border-white/5 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-stone-500 block">Vault Price</span>
+                            <span class="font-serif text-2xl text-gold">${formatPrice(watch.price)}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button onclick="openModal(${watch.id})" class="px-3.5 py-2.5 rounded-lg border border-white/15 hover:border-gold text-[11px] uppercase tracking-wider text-stone-300 transition-colors">
+                                Specs
+                            </button>
+                            <button onclick="addToCart(${watch.id})" class="px-4 py-2.5 rounded-lg bg-gold hover:bg-gold-light text-obsidian font-medium text-[11px] uppercase tracking-wider transition-colors">
+                                Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Category Filter Listeners
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('bg-gold', 'text-obsidian', 'font-medium');
+                    b.classList.add('bg-charcoal', 'text-stone-300');
+                });
+                btn.classList.remove('bg-charcoal', 'text-stone-300');
+                btn.classList.add('bg-gold', 'text-obsidian', 'font-medium');
+                currentFilter = btn.dataset.filter;
+                renderWatches();
+            });
+        });
+
+        function openModal(id) {
+            const w = watches.find(item => item.id === id);
+            if (!w) return;
+
+            const modal = document.getElementById('spec-modal');
+            const content = document.getElementById('modal-content');
+
+            content.innerHTML = `
+                <div class="md:col-span-5 bg-obsidian aspect-square md:aspect-auto">
+                    <img src="${w.image}" alt="${w.name}" class="w-full h-full object-cover">
+                </div>
+                <div class="md:col-span-7 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                    <div>
+                        <div class="flex items-center gap-3 text-[11px] uppercase tracking-[0.2em] text-gold mb-2">
+                            <span>Ref. ${w.ref}</span>
+                            <span>•</span>
+                            <span>${w.year}</span>
+                        </div>
+                        <h3 class="font-serif text-3xl sm:text-4xl text-white">${w.name}</h3>
+                        <p class="text-xs text-stone-400 mt-1">${w.subtitle} — ${w.condition}</p>
+                        <p class="text-sm text-stone-300 font-light leading-relaxed mt-4">${w.description}</p>
+
+                        <div class="grid grid-cols-2 gap-y-3 gap-x-4 mt-6 pt-6 border-t border-white/10 text-xs">
+                            <div>
+                                <span class="text-stone-500 block uppercase text-[10px] tracking-wider">Case Diameter</span>
+                                <span class="text-stone-200">${w.caseSize}</span>
+                            </div>
+                            <div>
+                                <span class="text-stone-500 block uppercase text-[10px] tracking-wider">Material</span>
+                                <span class="text-stone-200">${w.material}</span>
+                            </div>
+                            <div>
+                                <span class="text-stone-500 block uppercase text-[10px] tracking-wider">Movement</span>
+                                <span class="text-stone-200">${w.calibre}</span>
+                            </div>
+                            <div>
+                                <span class="text-stone-500 block uppercase text-[10px] tracking-wider">Power Reserve</span>
+                                <span class="text-stone-200">${w.powerReserve}</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-white/10 flex items-center justify-between gap-4">
+                        <div>
+                            <span class="text-[10px] uppercase tracking-widest text-stone-500 block">Immediate Release</span>
+                            <span class="font-serif text-3xl text-gold">${formatPrice(w.price)}</span>
+                        </div>
+                        <button onclick="addToCart(${w.id}); closeModal();" class="px-6 py-3.5 bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs tracking-[0.18em] uppercase rounded-lg transition-colors">
+                            Add to Acquisition Bag
+                        </button>
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('spec-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('hidden');
+        }
+
+        function addToCart(id) {
+            const watch = watches.find(w => w.id === id);
+            const existing = cart.find(item => item.id === id);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...watch, qty: 1 });
+            }
+            updateCartUI();
+            showToast(`Added ${watch.name} (Ref. ${watch.ref}) to Acquisition Bag`);
+        }
+
+        function updateQty(id, delta) {
+            const idx = cart.findIndex(item => item.id === id);
+            if (idx === -1) return;
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) {
+                cart.splice(idx, 1);
+            }
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cart-badge');
+            const itemsContainer = document.getElementById('cart-items');
+            const totalEl = document.getElementById('cart-total');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            const totalCount = cart.reduce((sum, item) => sum + item.qty, 0);
+            const totalPrice = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalCount;
+            totalEl.textContent = formatPrice(totalPrice);
+            checkoutBtn.disabled = cart.length === 0;
+
+            if (cart.length === 0) {
+                itemsContainer.innerHTML = `
+                    <div class="text-center py-14 space-y-3">
+                        <p class="font-serif text-2xl text-stone-400">Your Vault Bag is Empty</p>
+                        <p class="text-xs text-stone-500">Select a certified timepiece from our collection to reserve for insured dispatch.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            itemsContainer.innerHTML = cart.map(item => `
+                <div class="flex gap-4 bg-obsidian/70 p-3.5 rounded-xl border border-white/10">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-20 rounded-lg object-cover">
+                    <div class="flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start gap-2">
+                                <h4 class="font-serif text-lg text-white leading-tight">${item.name}</h4>
+                                <span class="text-xs text-gold font-medium">${formatPrice(item.price * item.qty)}</span>
+                            </div>
+                            <p class="text-[11px] text-stone-400">Ref. ${item.ref} • ${item.year}</p>
+                        </div>
+                        <div class="flex items-center gap-3 mt-2">
+                            <button onclick="updateQty(${item.id}, -1)" class="w-6 h-6 rounded border border-white/15 text-xs text-stone-300 hover:border-gold">-</button>
+                            <span class="text-xs text-white">${item.qty}</span>
+                            <button onclick="updateQty(${item.id}, 1)" class="w-6 h-6 rounded border border-white/15 text-xs text-stone-300 hover:border-gold">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function initiateCheckout() {
+            if (cart.length === 0) return;
+            const total = document.getElementById('cart-total').textContent;
+            cart = [];
+            updateCartUI();
+            toggleCart();
+            showToast(`Vault Hold Confirmed (${total}). Wire instructions & Brink's dispatch dossier sent.`);
+        }
+
+        function handleConciergeSubmit(e) {
+            e.preventDefault();
+            e.target.reset();
+            showToast("Sourcing brief logged. A Geneva horological advisor will respond within 2 hours.");
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            toastMsg.textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 4000);
+        }
+
+        // Initialize
+        renderWatches();
+        updateCartUI();
+    </script>
+</body>
+</html>
